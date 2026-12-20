@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favourites — Visit Edinburgh</title>
+  <meta name="description" content="View and manage your saved Edinburgh attractions stored locally in your browser.">
+  <meta property="og:title" content="Favourites — Visit Edinburgh">
+  <meta property="og:description" content="View and manage your saved Edinburgh attractions stored locally in your browser.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Visit Edinburgh</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        &#9776; Menu
+      </button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attractions.html">Attractions</a></li>
+          <li><a href="favourites.html" aria-current="page">Favourites (<span data-fav-count>0</span>)</a></li>
+          <li><a href="about.html">About Edinburgh</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="favourites-heading">
+      <h1 id="favourites-heading">Your Saved Favourites</h1>
+      <p>Attractions you bookmark are stored in your browser via <code>localStorage</code> and stay in sync across all pages.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="attractions.html">Browse More Attractions</a>
+        <button class="btn btn-secondary" type="button" data-clear-favs>Clear All Favourites</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="saved-list-heading">
+      <h2 id="saved-list-heading">Saved Attractions (<span data-fav-count>0</span>)</h2>
+      <div class="cards-grid" data-fav-list></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Visit Edinburgh City Guide | CPU4104 Web Development | Home &middot; Attractions &middot; Favourites &middot; About &middot; Contact</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

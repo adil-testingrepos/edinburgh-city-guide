@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attractions — Visit Edinburgh</title>
+  <meta name="description" content="Browse 6 Edinburgh attractions with category filters, keyword search, expandable visitor details, and favourites.">
+  <meta property="og:title" content="Attractions — Visit Edinburgh">
+  <meta property="og:description" content="Browse 6 Edinburgh attractions with category filters, keyword search, expandable visitor details, and favourites.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Visit Edinburgh</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        &#9776; Menu
+      </button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attractions.html" aria-current="page">Attractions</a></li>
+          <li><a href="favourites.html">Favourites (<span data-fav-count>0</span>)</a></li>
+          <li><a href="about.html">About Edinburgh</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="attractions-heading">
+      <h1 id="attractions-heading">Edinburgh Attractions</h1>
+      <p>Browse castles, parks, museums, and historic streets. Filter by category or search by keyword.</p>
+    </section>
+
+    <section aria-labelledby="filter-heading">
+      <h2 id="filter-heading">Filter &amp; Search</h2>
+      <div class="hero-actions" style="margin-bottom: 1.5rem;">
+        <button class="btn btn-dark" type="button" data-filter="All">All</button>
+        <button class="btn btn-outline-thistle" type="button" data-filter="Landmark">Landmark</button>
+        <button class="btn btn-outline-thistle" type="button" data-filter="Park">Park</button>
+        <button class="btn btn-outline-thistle" type="button" data-filter="Museum">Museum</button>
+        <input id="attraction-search" type="search" placeholder="Search attractions..." aria-label="Search attractions" style="padding: 0.6rem 0.9rem; border-radius: 8px; border: 1px solid #e2ddd5; min-width: 220px;">
+      </div>
+
+      <div class="cards-grid">
+        <article id="edinburgh-castle" class="card" data-id="edinburgh-castle" data-title="Edinburgh Castle" data-category="Landmark" data-location="Castlehill, Old Town">
+          <img class="card-media" src="media/images/edinburgh-castle.jpg" alt="Edinburgh Castle perched on Castle Rock">
+          <div class="card-body">
+            <span class="badge">Landmark</span>
+            <h3>Edinburgh Castle</h3>
+            <p class="card-location">Castlehill, Old Town</p>
+            <p>Iconic fortress perched on Castle Rock overlooking the city, home to the Honours of Scotland and the One O'Clock Gun.</p>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="contact.html?attraction=Edinburgh%20Castle">Enquire</a>
+              <button class="btn btn-outline-thistle" type="button" data-fav-btn>Add to Favourites</button>
+                          <button class="btn btn-secondary" type="button" data-details-btn aria-expanded="false" aria-controls="details-edinburgh-castle">View Details</button>
+            </div>
+            <div id="details-edinburgh-castle" class="card-details" hidden>
+              <p><strong>Visitor Info:</strong> Open daily (times vary seasonally). Pre-book online for peak dates; allow 2–3 hours. Steep cobbled paths inside.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="arthurs-seat" class="card" data-id="arthurs-seat" data-title="Arthur's Seat" data-category="Park" data-location="Holyrood Park">
+          <img class="card-media" src="media/images/arthurs-seat.jpg" alt="Panoramic view from Arthur's Seat in Holyrood Park">
+          <div class="card-body">
+            <span class="badge">Park</span>
+            <h3>Arthur's Seat</h3>
+            <p class="card-location">Holyrood Park</p>
+            <p>Ancient volcanic hill offering sweeping panoramic views across Edinburgh, Leith, and the Firth of Forth.</p>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="contact.html?attraction=Arthur%27s%20Seat">Enquire</a>
+              <button class="btn btn-outline-thistle" type="button" data-fav-btn>Add to Favourites</button>
+                          <button class="btn btn-secondary" type="button" data-details-btn aria-expanded="false" aria-controls="details-arthurs-seat">View Details</button>
+            </div>
+            <div id="details-arthurs-seat" class="card-details" hidden>
+              <p><strong>Visitor Info:</strong> Open 24/7, free entry. Moderate 45–60 min hike to the summit via Holyrood Park; wear sturdy footwear.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="national-museum" class="card" data-id="national-museum" data-title="National Museum of Scotland" data-category="Museum" data-location="Chambers Street">
+          <img class="card-media" src="media/images/national-museum.jpg" alt="Interior gallery of the National Museum of Scotland">
+          <div class="card-body">
+            <span class="badge">Museum</span>
+            <h3>National Museum of Scotland</h3>
+            <p class="card-location">Chambers Street</p>
+            <p>Free-entry museum showcasing Scottish history, science, art, and design with a rooftop terrace.</p>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="contact.html?attraction=National%20Museum%20of%20Scotland">Enquire</a>
+              <button class="btn btn-outline-thistle" type="button" data-fav-btn>Add to Favourites</button>
+                          <button class="btn btn-secondary" type="button" data-details-btn aria-expanded="false" aria-controls="details-national-museum">View Details</button>
+            </div>
+            <div id="details-national-museum" class="card-details" hidden>
+              <p><strong>Visitor Info:</strong> Open daily 10:00–17:00, free general admission. Step-free access, lifts, and family-friendly interactive galleries.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="royal-mile" class="card" data-id="royal-mile" data-title="The Royal Mile" data-category="Landmark" data-location="Old Town">
+          <img class="card-media" src="media/images/royal-mile.jpg" alt="Historic cobbled closes along Edinburgh's Royal Mile">
+          <div class="card-body">
+            <span class="badge">Landmark</span>
+            <h3>The Royal Mile</h3>
+            <p class="card-location">Old Town</p>
+            <p>Historic succession of streets linking Edinburgh Castle to the Palace of Holyroodhouse.</p>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="contact.html?attraction=The%20Royal%20Mile">Enquire</a>
+              <button class="btn btn-outline-thistle" type="button" data-fav-btn>Add to Favourites</button>
+                          <button class="btn btn-secondary" type="button" data-details-btn aria-expanded="false" aria-controls="details-royal-mile">View Details</button>
+            </div>
+            <div id="details-royal-mile" class="card-details" hidden>
+              <p><strong>Visitor Info:</strong> Open 24/7, free to walk. Connects Edinburgh Castle to Holyrood Palace with historic closes, shops, and street performers.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="calton-hill" class="card" data-id="calton-hill" data-title="Calton Hill" data-category="Park" data-location="East End">
+          <img class="card-media" src="media/images/calton-hill.jpg" alt="Monuments on Calton Hill at sunset">
+          <div class="card-body">
+            <span class="badge">Park</span>
+            <h3>Calton Hill</h3>
+            <p class="card-location">East End</p>
+            <p>Accessible hilltop park crowned by the National Monument and Nelson Monument.</p>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="contact.html?attraction=Calton%20Hill">Enquire</a>
+              <button class="btn btn-outline-thistle" type="button" data-fav-btn>Add to Favourites</button>
+                          <button class="btn btn-secondary" type="button" data-details-btn aria-expanded="false" aria-controls="details-calton-hill">View Details</button>
+            </div>
+            <div id="details-calton-hill" class="card-details" hidden>
+              <p><strong>Visitor Info:</strong> Open 24/7, free entry. Short 10–15 min climb for sunset views over the skyline, Dugald Stewart Monument, and Firth of Forth.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="scottish-national-gallery" class="card" data-id="scottish-national-gallery" data-title="Scottish National Gallery" data-category="Museum" data-location="The Mound">
+          <img class="card-media" src="media/images/national-gallery.jpg" alt="Neoclassical facade of the Scottish National Gallery">
+          <div class="card-body">
+            <span class="badge">Museum</span>
+            <h3>Scottish National Gallery</h3>
+            <p class="card-location">The Mound</p>
+            <p>Central collection of fine art spanning the Renaissance to modern Scottish painters.</p>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="contact.html?attraction=Scottish%20National%20Gallery">Enquire</a>
+              <button class="btn btn-outline-thistle" type="button" data-fav-btn>Add to Favourites</button>
+            
+              <button class="btn btn-secondary" type="button" data-details-btn aria-expanded="false" aria-controls="details-scottish-national-gallery">View Details</button>
+            </div>
+            <div id="details-scottish-national-gallery" class="card-details" hidden>
+              <p><strong>Visitor Info:</strong> Check opening times and accessibility details before visiting.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Visit Edinburgh City Guide | CPU4104 Web Development | Home &middot; Attractions &middot; Favourites &middot; About &middot; Contact</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

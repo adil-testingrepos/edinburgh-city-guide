@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit Edinburgh — City Guide</title>
+  <meta name="description" content="Explore Edinburgh's top landmarks, parks, museums, and historic streets with this mobile-first city guide.">
+  <meta property="og:title" content="Visit Edinburgh — City Guide">
+  <meta property="og:description" content="Explore Edinburgh's top landmarks, parks, museums, and historic streets with this mobile-first city guide.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Visit Edinburgh</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        &#9776; Menu
+      </button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="attractions.html">Attractions</a></li>
+          <li><a href="favourites.html">Favourites (<span data-fav-count>0</span>)</a></li>
+          <li><a href="about.html">About Edinburgh</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-heading">
+      <h1 id="hero-heading">Discover Historic Charm &amp; Highland Spirit in Edinburgh</h1>
+      <p>Explore castles, volcanic hills, world-class museums, and local markets.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="attractions.html">Explore Attractions</a>
+        <a class="btn btn-secondary" href="about.html">Why Edinburgh</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured Attractions (3-Column Desktop Grid)</h2>
+      <div class="cards-grid">
+        <article class="card" data-id="edinburgh-castle" data-title="Edinburgh Castle" data-category="Landmark" data-location="Castlehill, Old Town">
+          <img class="card-media" src="media/images/edinburgh-castle.jpg" alt="Edinburgh Castle perched on Castle Rock">
+          <div class="card-body">
+            <span class="badge">Landmark</span>
+            <h3>Edinburgh Castle</h3>
+            <p class="card-location">Castlehill, Old Town</p>
+            <p>Iconic fortress perched on Castle Rock overlooking the city.</p>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="attractions.html#edinburgh-castle">View Details</a>
+              <button class="btn btn-outline-thistle" type="button" data-fav-btn>Add to Favourites</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="arthurs-seat" data-title="Arthur's Seat" data-category="Park" data-location="Holyrood Park">
+          <img class="card-media" src="media/images/arthurs-seat.jpg" alt="Panoramic view from Arthur's Seat in Holyrood Park">
+          <div class="card-body">
+            <span class="badge">Park</span>
+            <h3>Arthur's Seat</h3>
+            <p class="card-location">Holyrood Park</p>
+            <p>Ancient volcanic hill offering sweeping panoramic views across Edinburgh.</p>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="attractions.html#arthurs-seat">View Details</a>
+              <button class="btn btn-outline-thistle" type="button" data-fav-btn>Add to Favourites</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="national-museum" data-title="National Museum of Scotland" data-category="Museum" data-location="Chambers Street">
+          <img class="card-media" src="media/images/national-museum.jpg" alt="Interior gallery of the National Museum of Scotland">
+          <div class="card-body">
+            <span class="badge">Museum</span>
+            <h3>National Museum of Scotland</h3>
+            <p class="card-location">Chambers Street</p>
+            <p>Free-entry museum showcasing Scottish history, science, art, and design.</p>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="attractions.html#national-museum">View Details</a>
+              <button class="btn btn-outline-thistle" type="button" data-fav-btn>Add to Favourites</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Visit Edinburgh City Guide | CPU4104 Web Development | Home &middot; Attractions &middot; Favourites &middot; About &middot; Contact</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

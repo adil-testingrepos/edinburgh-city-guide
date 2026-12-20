@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Edinburgh — Visit Edinburgh</title>
+  <meta name="description" content="Discover Edinburgh's Old and New Towns, outdoor spaces, and the design system behind this city guide.">
+  <meta property="og:title" content="About Edinburgh — Visit Edinburgh">
+  <meta property="og:description" content="Discover Edinburgh's Old and New Towns, outdoor spaces, and the design system behind this city guide.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Visit Edinburgh</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        &#9776; Menu
+      </button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attractions.html">Attractions</a></li>
+          <li><a href="favourites.html">Favourites (<span data-fav-count>0</span>)</a></li>
+          <li><a href="about.html" aria-current="page">About Edinburgh</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="about-heading">
+      <h1 id="about-heading">Why Visit Edinburgh?</h1>
+      <p>Scotland's capital blends UNESCO-listed Old and New Towns, volcanic landscapes, year-round festivals, and walkable neighbourhoods.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="attractions.html">Explore Attractions</a>
+        <a class="btn btn-secondary" href="contact.html">Plan Your Visit</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="highlights-heading">
+      <h2 id="highlights-heading">City Highlights &amp; Design Notes</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">Heritage</span>
+            <h3>Two Contrasting Districts</h3>
+            <p>Medieval closes and wynds in the Old Town sit opposite Georgian terraces and gardens in the New Town.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">Outdoors</span>
+            <h3>Hills &amp; Coastal Paths</h3>
+            <p>From Arthur's Seat and Calton Hill to the Water of Leith walkway, green spaces are minutes from the centre.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">Architecture</span>
+            <h3>Brand &amp; Accessibility</h3>
+            <p>Built with semantic HTML5, mobile-first CSS Grid, Georgia &amp; Inter typography, and high-contrast Highland Slate and Thistle tokens.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Visit Edinburgh City Guide | CPU4104 Web Development | Home &middot; Attractions &middot; Favourites &middot; About &middot; Contact</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
